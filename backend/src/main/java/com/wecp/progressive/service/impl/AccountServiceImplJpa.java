@@ -1,5 +1,6 @@
 package com.wecp.progressive.service.impl;
 
+<<<<<<< HEAD
 import java.sql.SQLException;
 import java.util.Collections;
 import java.util.List;
@@ -67,5 +68,9 @@ public class AccountServiceImplJpa implements AccountService {
         Collections.sort(sortedAccounts);
         return sortedAccounts;
     }
+=======
+
+public class AccountServiceImplJpa {
+>>>>>>> 836019a55c75d771679e98653d35c12dca69c6d9
     
 }

@@ -6,6 +6,7 @@ import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 
+<<<<<<< HEAD
 import org.springframework.stereotype.Service;
 
 import com.wecp.progressive.entity.Accounts;
@@ -18,6 +19,13 @@ public class AccountServiceImplArraylist implements AccountService {
     public AccountServiceImplArraylist() {
         accountsList = new ArrayList<>();
     }
+=======
+import com.wecp.progressive.entity.Accounts;
+import com.wecp.progressive.service.AccountService;
+
+public class AccountServiceImplArraylist implements AccountService {
+    private static List<Accounts> accountsList = new ArrayList<>();
+>>>>>>> 836019a55c75d771679e98653d35c12dca69c6d9
 
     @Override
     public List<Accounts> getAllAccounts() throws SQLException {
@@ -38,6 +46,10 @@ public class AccountServiceImplArraylist implements AccountService {
     }
 
     public void emptyArrayList() {
+<<<<<<< HEAD
         accountsList.clear();
+=======
+        accountsList = new ArrayList<>();
+>>>>>>> 836019a55c75d771679e98653d35c12dca69c6d9
     }
 }

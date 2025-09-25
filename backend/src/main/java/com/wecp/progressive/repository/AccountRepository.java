@@ -1,5 +1,6 @@
 package com.wecp.progressive.repository;
 
+<<<<<<< HEAD
 import java.util.List;
 
 import javax.transaction.Transactional;
@@ -25,4 +26,8 @@ public interface AccountRepository extends JpaRepository<Accounts, Integer> {
     @Transactional
     @Query("Delete from Accounts acc where acc.customer.customerId = :customerId")
     public void deleteByCustomerId(int customerId);
+=======
+
+public interface AccountRepository {
+>>>>>>> 836019a55c75d771679e98653d35c12dca69c6d9
 }

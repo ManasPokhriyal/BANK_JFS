@@ -3,6 +3,7 @@ package com.wecp.progressive.controller;
 
 import com.wecp.progressive.entity.Customers;
 import com.wecp.progressive.entity.Transactions;
+<<<<<<< HEAD
 // import com.wecp.progressive.service.CustomerService;
 import com.wecp.progressive.service.impl.CustomerServiceImplArraylist;
 import com.wecp.progressive.service.impl.CustomerServiceImplJpa;
@@ -64,6 +65,33 @@ public class CustomerController {
     @DeleteMapping("/{customerId}")
     public void deleteCustomer(int customerId) throws SQLException {
         customerServiceImplJpa.deleteCustomer(customerId);
+=======
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+public class CustomerController {
+
+    public ResponseEntity<List<Customers>> getAllCustomers() {
+        return null;
+    }
+
+    public ResponseEntity<Customers> getCustomerById(int customerId) {
+        return null;
+    }
+
+    public ResponseEntity<Integer> addCustomer(Customers customers) {
+        return null;
+    }
+
+    public ResponseEntity<Void> updateCustomer(int customerId, Customers customers) {
+        return null;
+    }
+    public ResponseEntity<Void> deleteCustomer(int customerId) {
+        return null;
+>>>>>>> 836019a55c75d771679e98653d35c12dca69c6d9
     }
 
     public ResponseEntity<List<Transactions>> getAllTransactionsByCustomerId(int customerId) {

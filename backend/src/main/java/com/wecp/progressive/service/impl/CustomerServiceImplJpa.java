@@ -1,5 +1,6 @@
 package com.wecp.progressive.service.impl;
 
+<<<<<<< HEAD
 import java.sql.SQLException;
 // import java.util.ArrayList;
 import java.util.Collections;
@@ -62,5 +63,8 @@ public class CustomerServiceImplJpa implements CustomerService {
         Optional<Customers> customer = customerRepository.findById(customerId);
         return ((customer.isEmpty())?null:customer.get());
     }
+=======
+public class CustomerServiceImplJpa {
+>>>>>>> 836019a55c75d771679e98653d35c12dca69c6d9
     
 }

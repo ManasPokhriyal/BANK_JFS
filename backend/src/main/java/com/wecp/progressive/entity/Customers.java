@@ -10,7 +10,11 @@ public class Customers implements Comparable<Customers> {
 
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
+<<<<<<< HEAD
     private Integer customerId;
+=======
+    private int customerId;
+>>>>>>> 836019a55c75d771679e98653d35c12dca69c6d9
     private String name;
     private String email;
     private String username;
@@ -19,7 +23,11 @@ public class Customers implements Comparable<Customers> {
     
     public Customers() {}
     
+<<<<<<< HEAD
     public Customers(Integer customerId, String name, String email, String username, String password) {
+=======
+    public Customers(int customerId, String name, String email, String username, String password) {
+>>>>>>> 836019a55c75d771679e98653d35c12dca69c6d9
         this.customerId = customerId;
         this.name = name;
         this.email = email;
@@ -27,11 +35,19 @@ public class Customers implements Comparable<Customers> {
         this.password = password;
     }
 
+<<<<<<< HEAD
     public Integer getCustomerId() {
         return customerId;
     }
 
     public void setCustomerId(Integer customerId) {
+=======
+    public int getCustomerId() {
+        return customerId;
+    }
+
+    public void setCustomerId(int customerId) {
+>>>>>>> 836019a55c75d771679e98653d35c12dca69c6d9
         this.customerId = customerId;
     }
 

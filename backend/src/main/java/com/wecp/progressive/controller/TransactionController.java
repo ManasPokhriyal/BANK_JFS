@@ -1,6 +1,7 @@
 package com.wecp.progressive.controller;
 
 import com.wecp.progressive.entity.Transactions;
+<<<<<<< HEAD
 import com.wecp.progressive.service.impl.AccountServiceImplJpa;
 import com.wecp.progressive.service.impl.TransactionServiceImplJpa;
 
@@ -62,5 +63,29 @@ public class TransactionController {
     @GetMapping("/user/{customerId}")
     public ResponseEntity<List<Transactions>> getAllTransactionsByCustomerId(@PathVariable int customerId) throws SQLException {
         return new ResponseEntity<>(transactionServiceImplJpa.getTransactionsByCustomerId(customerId), HttpStatus.OK);
+=======
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+public class TransactionController {
+
+    public ResponseEntity<List<Transactions>> getAllTransactions() {
+        return null;
+    }
+    public ResponseEntity<Transactions> getTransactionById(int transactionId) {
+        return null;
+    }
+    public ResponseEntity<Integer> addTransaction(Transactions transaction) {
+        return null;
+    }
+    public ResponseEntity<Void> updateTransaction(int transactionId, Transactions transaction) {
+        return null;
+    }
+    public ResponseEntity<Void> deleteTransaction(int transactionId) {
+        return null;
+>>>>>>> 836019a55c75d771679e98653d35c12dca69c6d9
     }
 }

@@ -30,7 +30,11 @@ public class TransactionDAOImpl implements TransactionDAO {
 
         try(PreparedStatement ps = conn.prepareStatement(q, Statement.RETURN_GENERATED_KEYS)) {
             ps.setInt(1, transaction.getTransactionId());
+<<<<<<< HEAD
             ps.setInt(2, transaction.getAccount().getAccountId());
+=======
+            ps.setInt(2, transaction.getAccountId());
+>>>>>>> 836019a55c75d771679e98653d35c12dca69c6d9
             ps.setDouble(3, transaction.getAmount());
             ps.setDate(4, new java.sql.Date((transaction.getTransactionDate()).getTime()));
             ps.setString(5, transaction.getTransactionType());
@@ -62,7 +66,11 @@ public class TransactionDAOImpl implements TransactionDAO {
         String q = "update transactions set account_id = ?, amount = ?, transaction_date = ?, transaction_type = ? where transaction_id = ?";
 
         try(PreparedStatement ps = conn.prepareStatement(q)) {
+<<<<<<< HEAD
             ps.setInt(1, transaction.getAccount().getAccountId());
+=======
+            ps.setInt(1, transaction.getAccountId());
+>>>>>>> 836019a55c75d771679e98653d35c12dca69c6d9
             ps.setDouble(2, transaction.getAmount());
             ps.setDate(3, new java.sql.Date((transaction.getTransactionDate()).getTime()));
             ps.setString(4, transaction.getTransactionType());

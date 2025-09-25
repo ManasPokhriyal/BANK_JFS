@@ -1,5 +1,6 @@
 package com.wecp.progressive.service.impl;
 
+<<<<<<< HEAD
 import java.sql.SQLException;
 import java.util.List;
 import java.util.Optional;
@@ -73,5 +74,8 @@ public class TransactionServiceImplJpa implements TransactionService {
         List<Transactions> transactionList = accList.stream().map(acc -> transactionRepository.findByAccountAccountId(acc.getAccountId())).collect(Collectors.toList());
         return transactionList;
     }
+=======
+public class TransactionServiceImplJpa {
+>>>>>>> 836019a55c75d771679e98653d35c12dca69c6d9
 
 }

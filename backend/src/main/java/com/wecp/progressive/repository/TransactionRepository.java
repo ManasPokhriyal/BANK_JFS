@@ -1,5 +1,6 @@
 package com.wecp.progressive.repository;
 
+<<<<<<< HEAD
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.data.jpa.repository.Query;
@@ -19,4 +20,7 @@ public interface TransactionRepository extends JpaRepository<Transactions, Integ
     @Transactional
     @Query("delete from Transactions t where t.account.customer.customerId = :customerId")
     void deleteByCustomerId(int customerId);
+=======
+public interface TransactionRepository  {
+>>>>>>> 836019a55c75d771679e98653d35c12dca69c6d9
 }

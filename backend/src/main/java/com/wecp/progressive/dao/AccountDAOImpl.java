@@ -70,8 +70,12 @@ public class AccountDAOImpl implements AccountDAO {
 
         try (PreparedStatement ps = connection.prepareStatement(q, Statement.RETURN_GENERATED_KEYS)) {
             ps.setInt(1, accounts.getAccountId());
+<<<<<<< HEAD
             // ps.setInt(2, accounts.getCustomerId());
             ps.setInt(2, accounts.getCustomers().getCustomerId());
+=======
+            ps.setInt(2, accounts.getCustomerId());
+>>>>>>> 836019a55c75d771679e98653d35c12dca69c6d9
             ps.setDouble(3, accounts.getBalance());
             if (ps.executeUpdate()>0) {
                 ResultSet rs = ps.getGeneratedKeys();
@@ -87,8 +91,12 @@ public class AccountDAOImpl implements AccountDAO {
         String q = "update accounts set customer_id = ?, balance = ? where account_id = ?";
 
         try (PreparedStatement ps = connection.prepareStatement(q, Statement.RETURN_GENERATED_KEYS)) {
+<<<<<<< HEAD
             // ps.setInt(1, accounts.getCustomerId());
             ps.setInt(1, accounts.getCustomers().getCustomerId());
+=======
+            ps.setInt(1, accounts.getCustomerId());
+>>>>>>> 836019a55c75d771679e98653d35c12dca69c6d9
             ps.setDouble(2, accounts.getBalance());
             ps.setInt(3, accounts.getAccountId());
             ps.executeUpdate();
